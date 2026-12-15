@@ -156,6 +156,17 @@ tr.sub td{background:none!important}
 .item{padding:24px 0;border-top:1.5px solid var(--ink);display:grid;grid-template-columns:40px minmax(0,1fr);gap:4px 14px}
 .item svg{grid-row:span 2;width:40px;height:40px}
 .item p{color:var(--mute);font-size:15px}
+/* team */
+.team-band{background:#FFFFFF;color:#141414}
+.team-band .lead{color:#666666;margin-top:20px}
+.team{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(32px,5vw,80px);align-items:start}
+.team-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 44px}
+.member{position:relative;padding-top:24px;border-top:1px solid rgba(20,20,20,.14)}
+.member::before{content:"";position:absolute;top:-1.5px;left:0;width:28px;height:3px;background:var(--y)}
+.member-role{font:700 12px/1.2 "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.08em;color:#666666}
+.member-name{margin:10px 0 18px;font-size:20px;font-weight:700;line-height:1.25;letter-spacing:-.01em;color:#141414}
+.team-link{display:inline-flex;align-items:center;gap:6px;padding:9px 18px;border-radius:999px;border:1.5px solid rgba(20,20,20,.2);font-size:14px;font-weight:700;color:#141414;text-decoration:none;transition:background .2s,border-color .2s}
+.team-link:hover{background:var(--y);border-color:var(--y)}
 /* end */
 .end{background:var(--night);color:#F3F3F0;padding-bottom:0}
 .end .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(32px,6vw,104px)}
@@ -178,14 +189,14 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
  .lane{display:none}
 }
 @media(max-width:860px){
- .hero .wrap,.head,.pgrid,.split2,.split2.rev,.more,.end .wrap{grid-template-columns:minmax(0,1fr)}
+ .hero .wrap,.head,.pgrid,.split2,.split2.rev,.more,.team,.end .wrap{grid-template-columns:minmax(0,1fr)}
  .hero .copy{padding-bottom:0}
  .stage{min-height:520px;max-width:480px;width:100%;margin:0 auto}
  nav .links{display:none}
  .split2 .obj{order:2}
 }
 @media(max-width:600px){
- .list,.schemes{grid-template-columns:minmax(0,1fr)}
+ .list,.schemes,.team-grid{grid-template-columns:minmax(0,1fr)}
  .facts{grid-template-columns:minmax(0,1fr)}
  .facts span+span{padding-left:0;border-left:0}
  .stage{min-height:460px}
@@ -368,6 +379,25 @@ Belum Dibayar: 3 transaksi (Rp160.000)</pre><small>21.04</small></div>
   <p class="lead" style="margin-top:20px">Hal kecil yang biasanya baru terasa kurang setelah seminggu dipakai.</p>
  </div>
  <div class="list" id="more"></div>
+</div></section>
+
+<section class="band team-band" id="tim"><div class="wrap team">
+ <div>
+  <h2>Di balik KilaPos.</h2>
+  <p class="lead">Dibangun oleh tim kecil yang fokus pada operasional kasir cepat dan andal tanpa internet.</p>
+ </div>
+ <div class="team-grid">
+  <div class="member">
+   <p class="member-role">Founder</p>
+   <h3 class="member-name">Arya Mardhani</h3>
+   <a class="team-link" href="https://www.linkedin.com/in/arya-mardhani/" target="_blank" rel="noopener noreferrer">LinkedIn &#8599;</a>
+  </div>
+  <div class="member">
+   <p class="member-role">Co-Founder</p>
+   <h3 class="member-name">Rizky Kurniawan</h3>
+   <a class="team-link" href="https://www.linkedin.com/in/rizky-kurniawan-kyku/" target="_blank" rel="noopener noreferrer">LinkedIn &#8599;</a>
+  </div>
+ </div>
 </div></section>
 
 <section class="band end" id="kebutuhan"><div class="wrap">
