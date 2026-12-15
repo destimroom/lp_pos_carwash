@@ -217,7 +217,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 <nav aria-label="Utama"><div class="wrap">
  <a class="logo" href="#top"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="18" fill="#141414"/><g fill="#FFC21A" stroke="#FFC21A"><circle cx="30" cy="35" r="17" fill="none" stroke-width="6"/><circle cx="30" cy="35" r="5" stroke="none"/><path d="M30 30V21M34.8 33.5l8.5-2.8M33 39l5.2 7.3M27 39l-5.2 7.3M25.2 33.5l-8.5-2.8" fill="none" stroke-width="2.6" stroke-linecap="round"/><path d="M51 6C51.8 11.5 52.5 12.2 58 13C52.5 13.8 51.8 14.5 51 20C50.2 14.5 49.5 13.8 44 13C49.5 12.2 50.2 11.5 51 6Z" stroke="none"/></g></svg>KilaPos</a>
  <div class="links"><a href="#alur">Alur kerja</a><a href="#harga">Harga</a><a href="#laporan">Laporan</a><a href="#member">Member</a><a href="#kebutuhan">Kebutuhan</a></div>
- <a class="btn dark" href="#unduh">Unduh APK</a>
+ <a class="btn dark" href="https://github.com/destimroom/lp_pos_carwash/releases/download/apk-terbaru/KilaPos.apk" rel="noopener noreferrer" download="KilaPos.apk">Unduh APK</a>
 </div></nav>
 
 <header class="band hero" id="top"><div class="wrap">
@@ -226,7 +226,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
   <h1>Kasir cuci kendaraan yang tetap jalan <span class="ul">tanpa internet.<svg viewBox="0 0 300 18" preserveAspectRatio="none" aria-hidden="true"><path d="M3 12C60 5 140 3 205 6c35 2 62 4 92 2M40 15c50-4 120-6 170-3" fill="none" stroke="#141414" stroke-width="4" stroke-linecap="round"/></svg></span></h1>
   <p class="lead">Ketik plat, pilih layanan, terima tunai atau QRIS, lalu cetak struk. Antrian, member, dan laporan harian tercatat rapi di HP atau tablet Android Anda.</p>
   <div class="cta">
-   <a class="btn dark" href="#unduh">Unduh APK <i aria-hidden="true">&rarr;</i></a>
+   <a class="btn dark" href="https://github.com/destimroom/lp_pos_carwash/releases/download/apk-terbaru/KilaPos.apk" rel="noopener noreferrer" download="KilaPos.apk">Unduh APK <i aria-hidden="true">&rarr;</i></a>
    <a class="btn ghost" href="#alur">Lihat alur kerja</a>
   </div>
   <div class="facts">
@@ -405,7 +405,7 @@ Belum Dibayar: 3 transaksi (Rp160.000)</pre><small>21.04</small></div>
   <h2>Pasang hari ini, pakai di shift berikutnya.</h2>
   <p class="lead">Unduh APK, daftarkan akun toko, buat profil kasir, cek daftar harga, lalu kendaraan pertama bisa langsung masuk antrian.</p>
   <div class="cta">
-   <a class="btn yel" href="#unduh">Unduh APK <i aria-hidden="true">&rarr;</i></a>
+   <a class="btn yel" href="https://github.com/destimroom/lp_pos_carwash/releases/download/apk-terbaru/KilaPos.apk" rel="noopener noreferrer" download="KilaPos.apk">Unduh APK <i aria-hidden="true">&rarr;</i></a>
    <a class="btn ghost" href="#alur">Lihat alur lagi</a>
   </div>
  </div>
@@ -421,21 +421,6 @@ Belum Dibayar: 3 transaksi (Rp160.000)</pre><small>21.04</small></div>
 </section>
 <footer><div class="wrap"><span>KilaPos &middot; aplikasi kasir cuci mobil dan motor untuk Android</span></div></footer>
 
-<script>{
-const rp=n=>n==null?'&ndash;':'Rp'+n.toLocaleString('id-ID');
-const main=[['Cuci Reguler',15000,35000,45000],['Cuci + Vakum',null,50000,65000],['Snow Wash',20000,45000,55000]];
-const add=[['Wax / Pengkilap',15000,30000,40000],['Semir Ban',5000,10000,15000],['Cuci Mesin',null,35000,45000]];
-const row=r=>'<tr><td>'+r[0]+'</td>'+r.slice(1).map(v=>'<td class="'+(v==null?'na':'')+'">'+rp(v)+'</td>').join('')+'</tr>';
-document.getElementById('rows').innerHTML='<tr class="sub"><td colspan="4">Layanan utama</td></tr>'+main.map(row).join('')+'<tr class="sub"><td colspan="4">Layanan tambahan</td></tr>'+add.map(row).join('');
-const ic=d=>'<svg viewBox="0 0 40 40" aria-hidden="true"><rect x=".75" y=".75" width="38.5" height="38.5" rx="12" fill="none" stroke="currentColor" stroke-opacity=".2" stroke-width="1.5"/><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+d+'</g></svg>';
-const more=[
- ['Produk dan stok','Jual parfum gantung, lap microfiber, atau air mineral di transaksi yang sama. Stok berkurang otomatis dan ada peringatan saat menipis.','<path d="M12 16l8-4 8 4v9l-8 4-8-4z"/><path d="M12 16l8 4 8-4M20 20v9"/>'],
- ['Pelanggan berdasarkan plat','Cari lewat plat, nama, atau no. WA. Lihat berapa kali datang, kapan terakhir, dan riwayat transaksinya.','<rect x="10" y="15" width="20" height="10" rx="2"/><path d="M14 20h12"/>'],
- ['Cadangan data','Ekspor database ke penyimpanan HP atau bagikan lewat menu share, dan nyalakan backup otomatis. Impor kembali kapan saja kalau HP ganti.','<path d="M20 11v12m-5-5 5 5 5-5"/><path d="M12 25v3h16v-3"/>'],
- ['Owner dan kasir per shift','Setiap kasir punya profil dengan PIN 6 digit sendiri. Owner mengatur siapa yang boleh memberi diskon manual, membatalkan transaksi, atau mengirim promo WA.','<circle cx="17" cy="16" r="3.5"/><path d="M11 27c0-3.5 2.7-6 6-6s6 2.5 6 6"/><circle cx="25.5" cy="17.5" r="2.5"/><path d="M25 21.5c2.6 0 4.5 2 4.5 4.5"/>'],
- ['Nomor transaksi rapi','Format CW + tanggal + urutan, misalnya CW261211-007, jadi mudah dicari saat pelanggan komplain.','<path d="M13 11h14v18l-3-2-2 2-2-2-2 2-2-2-3 2z"/><path d="M16 16h8M16 20h6"/>'],
- ['Mode gelap','Satu ketukan untuk tampilan gelap, lebih nyaman untuk outlet yang buka sampai malam.','<path d="M25 23.5A7.5 7.5 0 0 1 16.5 15a7.5 7.5 0 1 0 8.5 8.5z"/>']];
-document.getElementById('more').innerHTML=more.map(m=>'<div class="item">'+ic(m[2])+'<h3>'+m[0]+'</h3><p>'+m[1]+'</p></div>').join('');
-}</script>
+<script src="app.js" defer></script>
 </body>
 </html>
