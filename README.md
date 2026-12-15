@@ -1,6 +1,6 @@
-# Landing page POS Carwash
+# Landing page KilaPos
 
-Halaman promosi aplikasi kasir POS Carwash (Android). Satu file HTML statis tanpa build step.
+Halaman promosi aplikasi kasir KilaPos (Android). Satu file HTML statis tanpa build step.
 
 - `index.html`: halaman lengkap (CSS dan JS inline, font dari Google Fonts)
 - `img/`: screenshot aplikasi dan ilustrasi kendaraan/kota dalam format WebP
