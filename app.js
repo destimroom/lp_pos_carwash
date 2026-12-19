@@ -1,6 +1,62 @@
 'use strict';
 
+/**
+ * Konfigurasi terpusat landing page KilaPos.
+ * Ubah nilai di bawah ini jika nomor WhatsApp, versi APK, atau ukuran file berubah.
+ */
+const SITE_CONFIG = {
+  brandName: 'KilaPos',
+  whatsappNumber: '6289686419737',
+  whatsappDisplay: '0896-8641-9737',
+  whatsappDefaultMessage:
+    'Halo tim KilaPos, saya pemilik usaha cuci kendaraan dan tertarik mencoba versi Beta.',
+  whatsappSetupMessage:
+    'Halo tim KilaPos, saya butuh bantuan setup aplikasi / printer Bluetooth untuk KilaPos Beta.',
+  apkUrl:
+    'https://github.com/destimroom/lp_pos_carwash/releases/download/apk-terbaru/kilapos-release.apk',
+  apkFilename: 'kilapos-release.apk',
+  apkVersion: 'Beta', // Ganti mis. "v0.9.0-beta" saat nomor versi sudah ditetapkan
+  apkSize: '~70 MB',
+  minAndroid: 'Android 8.0+',
+  supportHours: 'Senin–Minggu, 09.00–21.00 WIB',
+  copyrightYear: '2026',
+};
+
+const buildWaUrl = (message) =>
+  'https://wa.me/' +
+  SITE_CONFIG.whatsappNumber +
+  '?text=' +
+  encodeURIComponent(message);
+
 (() => {
+  // 1. Terapkan nilai teks dari SITE_CONFIG
+  document.querySelectorAll('[data-config]').forEach((el) => {
+    const key = el.getAttribute('data-config');
+    if (key && key in SITE_CONFIG) {
+      el.textContent = SITE_CONFIG[key];
+    }
+  });
+
+  // 2. Terapkan URL download APK ke seluruh tombol unduh
+  document.querySelectorAll('[data-apk-link]').forEach((link) => {
+    link.setAttribute('href', SITE_CONFIG.apkUrl);
+    link.setAttribute('download', SITE_CONFIG.apkFilename);
+    link.setAttribute('rel', 'noopener noreferrer');
+  });
+
+  // 3. Terapkan URL WhatsApp sesuai konteks pesan
+  document.querySelectorAll('[data-wa]').forEach((link) => {
+    const kind = link.getAttribute('data-wa');
+    const msg =
+      kind === 'setup'
+        ? SITE_CONFIG.whatsappSetupMessage
+        : SITE_CONFIG.whatsappDefaultMessage;
+    link.setAttribute('href', buildWaUrl(msg));
+    link.setAttribute('target', '_blank');
+    link.setAttribute('rel', 'noopener noreferrer');
+  });
+
+  // 4. Render tabel tarif layanan bawaan
   const rp = (n) => (n == null ? '&ndash;' : 'Rp' + n.toLocaleString('id-ID'));
   const main = [
     ['Cuci Reguler', 15000, 35000, 45000],
@@ -31,6 +87,7 @@
       add.map(row).join('');
   }
 
+  // 5. Render grid fitur tambahan
   const ic = (d) =>
     '<svg viewBox="0 0 40 40" aria-hidden="true"><rect x=".75" y=".75" width="38.5" height="38.5" rx="12" fill="none" stroke="currentColor" stroke-opacity=".2" stroke-width="1.5"/><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">' +
     d +
@@ -75,4 +132,28 @@
       .map((m) => '<div class="item">' + ic(m[2]) + '<h3>' + m[0] + '</h3><p>' + m[1] + '</p></div>')
       .join('');
   }
+
+  // 6. Kontrol modal Kebijakan Privasi & Syarat & Ketentuan
+  document.querySelectorAll('[data-modal-open]').forEach((trigger) => {
+    trigger.addEventListener('click', (e) => {
+      const id = trigger.getAttribute('data-modal-open');
+      const dialog = id ? document.getElementById(id) : null;
+      if (dialog && typeof dialog.showModal === 'function') {
+        e.preventDefault();
+        dialog.showModal();
+      }
+    });
+  });
+
+  document.querySelectorAll('dialog.legal-modal').forEach((dialog) => {
+    dialog.querySelectorAll('[data-modal-close]').forEach((btn) => {
+      btn.addEventListener('click', () => dialog.close());
+    });
+    // Tutup saat klik area backdrop di luar isi dialog
+    dialog.addEventListener('click', (e) => {
+      if (e.target === dialog) {
+        dialog.close();
+      }
+    });
+  });
 })();
