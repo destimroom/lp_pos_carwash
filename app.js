@@ -9,13 +9,13 @@ const SITE_CONFIG = {
   whatsappNumber: '6289686419737',
   whatsappDisplay: '0896-8641-9737',
   whatsappDefaultMessage:
-    'Halo tim KilaPos, saya pemilik usaha cuci kendaraan dan tertarik mencoba versi Beta.',
+    'Halo tim KilaPos, saya pemilik usaha cuci kendaraan dan tertarik mencoba gratis 30 hari aplikasi KilaPos.',
   whatsappSetupMessage:
-    'Halo tim KilaPos, saya butuh bantuan setup aplikasi / printer Bluetooth untuk KilaPos Beta.',
+    'Halo tim KilaPos, saya butuh bantuan setup aplikasi / printer Bluetooth untuk KilaPos.',
   apkUrl:
     'https://github.com/destimroom/lp_pos_carwash/releases/download/apk-terbaru/kilapos-release.apk',
   apkFilename: 'kilapos-release.apk',
-  apkVersion: 'Beta', // Ganti mis. "v0.9.0-beta" saat nomor versi sudah ditetapkan
+  apkVersion: '', // Opsional: isi mis. "v1.0.0" jika nomor versi rilis ingin ditampilkan
   apkSize: '~70 MB',
   minAndroid: 'Android 8.0+',
   supportHours: 'Senin–Minggu, 09.00–21.00 WIB',

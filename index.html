@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>KilaPos (Open Beta) · Aplikasi kasir cuci mobil dan motor Android</title>
-<meta name="description" content="KilaPos adalah aplikasi kasir cuci mobil dan motor Android yang tetap jalan tanpa internet. Coba gratis selama Open Beta: antrian rapi, tarif 3 jenis kendaraan, struk thermal 58 mm, laporan WhatsApp, dan member stempel.">
-<meta property="og:title" content="KilaPos (Open Beta) · Kasir Cuci Kendaraan Offline Android">
-<meta property="og:description" content="Gratis selama masa Beta. Catat plat, pilih layanan, terima tunai/QRIS, cetak struk 58 mm, dan kirim laporan harian ke WhatsApp — tetap jalan tanpa internet.">
+<title>KilaPos · Aplikasi kasir cuci mobil dan motor Android</title>
+<meta name="description" content="KilaPos adalah aplikasi kasir cuci mobil dan motor Android yang tetap jalan tanpa internet. Gratis coba 30 hari untuk pendaftar baru: antrian rapi, tarif 3 jenis kendaraan, struk thermal 58 mm, laporan WhatsApp, dan member stempel.">
+<meta property="og:title" content="KilaPos · Kasir Cuci Kendaraan Offline Android">
+<meta property="og:description" content="Gratis coba 30 hari untuk pendaftar baru. Catat plat, pilih layanan, terima tunai/QRIS, cetak struk 58 mm, dan kirim laporan harian ke WhatsApp — tetap jalan tanpa internet.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.kilapos.my.id/">
 <meta property="og:locale" content="id_ID">
@@ -15,10 +15,10 @@
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="KilaPos Open Beta: aplikasi kasir cuci kendaraan offline untuk Android">
+<meta property="og:image:alt" content="KilaPos: aplikasi kasir cuci kendaraan offline untuk Android, gratis coba 30 hari">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="KilaPos (Open Beta) · Kasir Cuci Kendaraan Offline Android">
-<meta name="twitter:description" content="Coba gratis selama Open Beta. Antrian, tarif 3 jenis kendaraan, struk Bluetooth 58 mm, laporan WA, dan member stempel.">
+<meta name="twitter:title" content="KilaPos · Kasir Cuci Kendaraan Offline Android">
+<meta name="twitter:description" content="Gratis coba 30 hari untuk pendaftar baru. Antrian, tarif 3 jenis kendaraan, struk Bluetooth 58 mm, laporan WA, dan member stempel.">
 <meta name="twitter:image" content="https://www.kilapos.my.id/img/og-kilapos.png">
 <link rel="icon" type="image/svg+xml" href="img/kilapos-logo.svg">
 <meta name="claude:search" content="Landing page promosi aplikasi kasir KilaPos untuk usaha cuci mobil dan motor di Android. Halaman menjelaskan alur kendaraan dari masuk sampai diambil, harga per jenis kendaraan, pembayaran tunai dan QRIS, struk thermal 58 mm, membership pelanggan, dan laporan harian. Bergaya kuning, hitam dan putih dengan tangkapan layar aplikasi, struk, kartu stempel, catatan tulisan tangan, dan pemandangan jalan malam.">
@@ -200,7 +200,7 @@ tr.sub td{background:none!important}
 .install-card .chip{--c:var(--y)}
 .install-card p{font-size:15px;color:var(--mute)}
 .install-note{margin-top:auto;padding:12px 14px;border-radius:12px;background:var(--rec);font-size:13.5px;color:var(--mute);line-height:1.45}
-.install-card code{font:700 13px/1.3 "JetBrains Mono",monospace;color:var(--ink);background:var(--rec);padding:2px 6px;border-radius:6px}
+.install-card code{font:700 13px/1.3 "JetBrains Mono",monospace;color:var(--ink);background:var(--rec);padding:2px 6px;border-radius:6px;white-space:nowrap}
 /* faq */
 .faq-wrap{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.42fr);gap:clamp(32px,5vw,80px);align-items:start}
 .faq-wrap .lead{margin-top:18px}
@@ -255,9 +255,9 @@ footer h4{margin:0 0 12px;font-size:13px;font-weight:700;text-transform:uppercas
 .foot-legal button{background:none;border:0;padding:0;color:#a0a099;font:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 .foot-legal button:hover{color:var(--y)}
 /* floating whatsapp */
-.wa-float{position:fixed;right:20px;bottom:20px;z-index:20;display:inline-flex;align-items:center;gap:10px;background:#1f9d55;color:#fff;padding:12px 18px 12px 14px;border-radius:999px;font-weight:700;font-size:14.5px;text-decoration:none;box-shadow:0 14px 30px -10px rgba(0,0,0,.5);transition:transform .2s,background .2s}
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:20;display:grid;place-items:center;width:56px;height:56px;background:#1f9d55;color:#fff;padding:0;border-radius:50%;text-decoration:none;box-shadow:0 14px 30px -10px rgba(0,0,0,.5);transition:transform .2s,background .2s}
 .wa-float:hover{transform:translateY(-2px);background:#188547}
-.wa-float svg{width:24px;height:24px;flex:none}
+.wa-float svg{width:28px;height:28px;flex:none}
 /* legal modal */
 dialog.legal-modal{border:0;border-radius:20px;padding:0;max-width:560px;width:calc(100% - 32px);background:var(--card);color:var(--ink);box-shadow:0 28px 70px -20px rgba(0,0,0,.55)}
 dialog.legal-modal::backdrop{background:rgba(13,16,21,.68);backdrop-filter:blur(2px)}
@@ -295,8 +295,8 @@ dialog.legal-modal::backdrop{background:rgba(13,16,21,.68);backdrop-filter:blur(
  .receipt{padding:16px 12px 24px}
  th,td{padding:12px 5px}thead th{white-space:normal;font-size:12px}.veh{width:64px;height:40px}.veh img{height:34px}.veh::after{width:56px}tbody td{font-size:14px}
  .card{left:0}
- .wa-float{right:16px;bottom:16px;width:54px;height:54px;padding:0;justify-content:center}
- .wa-float span{display:none}
+ .wa-float{right:16px;bottom:16px;width:52px;height:52px}
+ .wa-float svg{width:26px;height:26px}
  nav .wrap{gap:12px;padding:10px 16px}
  nav .btn{min-height:40px;padding:0 14px;font-size:13.5px}
  footer{padding-bottom:92px}
@@ -314,23 +314,23 @@ dialog.legal-modal::backdrop{background:rgba(13,16,21,.68);backdrop-filter:blur(
 
 <nav aria-label="Utama"><div class="wrap">
  <a class="logo" href="#top"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="18" fill="#141414"/><g fill="#FFC21A" stroke="#FFC21A"><circle cx="30" cy="35" r="17" fill="none" stroke-width="6"/><circle cx="30" cy="35" r="5" stroke="none"/><path d="M30 30V21M34.8 33.5l8.5-2.8M33 39l5.2 7.3M27 39l-5.2 7.3M25.2 33.5l-8.5-2.8" fill="none" stroke-width="2.6" stroke-linecap="round"/><path d="M51 6C51.8 11.5 52.5 12.2 58 13C52.5 13.8 51.8 14.5 51 20C50.2 14.5 49.5 13.8 44 13C49.5 12.2 50.2 11.5 51 6Z" stroke="none"/></g></svg>KilaPos<span class="beta-badge">BETA</span></a>
- <div class="links"><a href="#alur">Alur kerja</a><a href="#harga">Tarif Layanan</a><a href="#laporan">Laporan</a><a href="#member">Member</a><a href="#beta">Program Beta</a><a href="#faq">FAQ</a></div>
- <a class="btn dark" data-apk-link href="https://github.com/destimroom/lp_pos_carwash/releases/download/apk-terbaru/kilapos-release.apk" rel="noopener noreferrer" download="kilapos-release.apk">Unduh APK Beta</a>
+ <div class="links"><a href="#alur">Alur kerja</a><a href="#harga">Tarif Layanan</a><a href="#laporan">Laporan</a><a href="#member">Member</a><a href="#mulai">Coba Gratis</a><a href="#faq">FAQ</a></div>
+ <a class="btn dark" data-apk-link href="https://github.com/destimroom/lp_pos_carwash/releases/download/apk-terbaru/kilapos-release.apk" rel="noopener noreferrer" download="kilapos-release.apk">Unduh APK</a>
 </div></nav>
 
 <header class="band hero" id="top"><div class="wrap">
  <div class="copy">
   <div class="hero-badges">
    <span class="plate">B 2077 XYZ</span>
-   <span class="beta-pill">Open Beta &middot; Gratis Dicoba</span>
+   <span class="beta-pill">Gratis Coba 30 Hari</span>
   </div>
   <h1>Kasir cuci kendaraan yang tetap jalan <span class="ul">tanpa internet.<svg viewBox="0 0 300 18" preserveAspectRatio="none" aria-hidden="true"><path d="M3 12C60 5 140 3 205 6c35 2 62 4 92 2M40 15c50-4 120-6 170-3" fill="none" stroke="#141414" stroke-width="4" stroke-linecap="round"/></svg></span></h1>
   <p class="lead">Ketik plat, pilih layanan, terima tunai atau QRIS, lalu cetak struk. Antrian, member, dan laporan harian tercatat rapi di HP atau tablet Android Anda.</p>
   <div class="cta">
-   <a class="btn dark" data-apk-link href="https://github.com/destimroom/lp_pos_carwash/releases/download/apk-terbaru/kilapos-release.apk" rel="noopener noreferrer" download="kilapos-release.apk">Unduh APK Beta <i aria-hidden="true">&rarr;</i></a>
-   <a class="btn wa-btn" data-wa="default" href="https://wa.me/6289686419737?text=Halo%20tim%20KilaPos%2C%20saya%20pemilik%20usaha%20cuci%20kendaraan%20dan%20tertarik%20mencoba%20versi%20Beta." target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#wa-icon"/></svg>Tanya via WhatsApp</a>
+   <a class="btn dark" data-apk-link href="https://github.com/destimroom/lp_pos_carwash/releases/download/apk-terbaru/kilapos-release.apk" rel="noopener noreferrer" download="kilapos-release.apk">Unduh APK <i aria-hidden="true">&rarr;</i></a>
+   <a class="btn wa-btn" data-wa="default" href="https://wa.me/6289686419737?text=Halo%20tim%20KilaPos%2C%20saya%20pemilik%20usaha%20cuci%20kendaraan%20dan%20tertarik%20mencoba%20gratis%2030%20hari%20aplikasi%20KilaPos." target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#wa-icon"/></svg>Tanya via WhatsApp</a>
   </div>
-  <p class="hero-micro"><span data-config="apkVersion">Beta</span> &middot; <span data-config="apkSize">~70 MB</span> &middot; <span data-config="minAndroid">Android 8.0+</span> &middot; Gratis selama masa Beta &middot; <a href="#cara-pasang">Cara pasang APK?</a></p>
+  <p class="hero-micro"><span data-config="apkSize">~70 MB</span> &middot; <span data-config="minAndroid">Android 8.0+</span> &middot; Gratis coba 30 hari &middot; <a href="#cara-pasang">Cara pasang APK?</a></p>
   <a class="hero-sublink" href="#alur">Lihat alur kerja &darr;</a>
   <div class="facts">
    <span><b>&lt; 60 detik</b>target dari plat sampai struk</span>
@@ -484,61 +484,61 @@ Belum Dibayar: 3 transaksi (Rp160.000)</pre><small>21.04</small></div>
  <div class="list" id="more"></div>
 </div></section>
 
-<section class="band alt" id="beta"><div class="wrap">
+<section class="band alt" id="mulai"><div class="wrap">
  <div class="beta-head">
-  <span class="beta-tag">Program Open Beta</span>
-  <h2>Gratis selama masa Beta. Bantu kami sempurnakan KilaPos.</h2>
-  <p class="lead">Seluruh fitur KilaPos dapat digunakan secara gratis selama tahap Open Beta — tanpa kartu kredit, tanpa biaya tersembunyi, dan tanpa tagihan otomatis.</p>
+  <span class="beta-tag">Uji Coba 30 Hari</span>
+  <h2>Gratis coba 30 hari untuk pendaftar baru. Tanpa ribet, langsung pakai.</h2>
+  <p class="lead">Setiap pendaftar baru langsung mendapatkan akses penuh selama 30 hari untuk menguji seluruh alur kasir di outletnya — tanpa kartu kredit, tanpa biaya tersembunyi, dan tanpa tagihan otomatis.</p>
  </div>
  <div class="beta-grid">
   <article class="beta-card">
    <span class="bnum">01</span>
-   <h3>Akses penuh gratis selama Beta</h3>
-   <p>Nikmati seluruh fitur: antrian, tarif 3 jenis kendaraan, laporan WhatsApp, member &amp; stempel, serta mode offline tanpa batasan transaksi.</p>
+   <h3>Gratis 30 hari akses penuh</h3>
+   <p>Coba semua fitur (antrian, tarif 3 jenis kendaraan, laporan harian WA, member &amp; stempel, mode offline) tanpa batasan selama 30 hari pertama.</p>
   </article>
   <article class="beta-card">
    <span class="bnum">02</span>
-   <h3>Dibantu setup langsung</h3>
-   <p>Tim kami siap membantu mengatur daftar layanan dan menyambungkan printer thermal Bluetooth 58 mm lewat WhatsApp.</p>
+   <h3>Dibantu setup langsung via WhatsApp</h3>
+   <p>Tim kami siap bantu atur daftar layanan dan koneksi printer thermal Bluetooth 58 mm sampai siap dipakai di meja kasir.</p>
   </article>
   <article class="beta-card">
    <span class="bnum">03</span>
-   <h3>Prioritas request fitur</h3>
-   <p>Masukan dari operasional harian outlet Anda langsung menjadi pertimbangan perbaikan dan fitur sebelum rilis publik.</p>
+   <h3>Tanpa kartu kredit &amp; tanpa tagihan otomatis</h3>
+   <p>Cukup unduh APK dan daftarkan akun toko. Setelah 30 hari, Anda bebas menentukan apakah ingin lanjut atau berhenti.</p>
   </article>
   <article class="beta-card">
    <span class="bnum">04</span>
-   <h3>Penawaran khusus saat rilis publik</h3>
-   <p>Pengguna Beta akan menerima pemberitahuan lebih awal dan harga khusus ketika versi publik resmi dirilis nanti.</p>
+   <h3>Komunikasi langsung dengan tim pembuat</h3>
+   <p>Ada kendala teknis atau pertanyaan operasional? Langsung chat tim KilaPos lewat WhatsApp (<span data-config="supportHours">Senin&ndash;Minggu, 09.00&ndash;21.00 WIB</span>).</p>
   </article>
  </div>
  <div class="cta beta-actions">
-  <a class="btn yel" data-apk-link href="https://github.com/destimroom/lp_pos_carwash/releases/download/apk-terbaru/kilapos-release.apk" rel="noopener noreferrer" download="kilapos-release.apk">Unduh APK Beta <i aria-hidden="true">&rarr;</i></a>
-  <a class="btn wa-btn" data-wa="default" href="https://wa.me/6289686419737?text=Halo%20tim%20KilaPos%2C%20saya%20pemilik%20usaha%20cuci%20kendaraan%20dan%20tertarik%20mencoba%20versi%20Beta." target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#wa-icon"/></svg>Daftar &amp; Tanya via WhatsApp</a>
+  <a class="btn yel" data-apk-link href="https://github.com/destimroom/lp_pos_carwash/releases/download/apk-terbaru/kilapos-release.apk" rel="noopener noreferrer" download="kilapos-release.apk">Unduh APK <i aria-hidden="true">&rarr;</i></a>
+  <a class="btn wa-btn" data-wa="default" href="https://wa.me/6289686419737?text=Halo%20tim%20KilaPos%2C%20saya%20pemilik%20usaha%20cuci%20kendaraan%20dan%20tertarik%20mencoba%20gratis%2030%20hari%20aplikasi%20KilaPos." target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#wa-icon"/></svg>Tanya &amp; Daftar via WhatsApp</a>
  </div>
 </div></section>
 
 <section class="band" id="cara-pasang"><div class="wrap">
  <div class="head">
   <h2>Mulai dalam 3 menit.</h2>
-  <p class="lead">Tidak perlu setup rumit. Ikuti tiga langkah singkat berikut untuk memasang KilaPos Beta di HP atau tablet Android Anda.</p>
+  <p class="lead">Tidak perlu setup rumit. Ikuti tiga langkah singkat berikut untuk memasang KilaPos di HP atau tablet Android Anda.</p>
  </div>
  <div class="install-grid">
   <article class="install-card">
    <span class="chip">Langkah 1</span>
    <h3>Unduh file APK (<span data-config="apkSize">~70 MB</span>)</h3>
-   <p>Klik tombol <strong>Unduh APK Beta</strong> di halaman ini untuk mengunduh file resmi <code data-config="apkFilename">kilapos-release.apk</code> langsung ke perangkat Anda.</p>
+   <p>Klik tombol <strong>Unduh APK</strong> di halaman ini untuk mengunduh file resmi <code data-config="apkFilename">kilapos-release.apk</code> langsung ke perangkat Anda.</p>
   </article>
   <article class="install-card">
    <span class="chip">Langkah 2</span>
    <h3>Izinkan pemasangan di Android</h3>
    <p>Buka file yang sudah diunduh, lalu aktifkan izin <em>Install unknown apps</em> (Sumber tidak dikenal) dari browser saat Android meminta konfirmasi.</p>
-   <p class="install-note">Peringatan ini wajar karena versi Beta didistribusikan langsung di luar Google Play Store agar pembaruan dan perbaikan bug bisa lebih cepat.</p>
+   <p class="install-note">Peringatan ini wajar karena file APK resmi diunduh langsung dari situs KilaPos di luar Google Play Store.</p>
   </article>
   <article class="install-card">
    <span class="chip">Langkah 3</span>
    <h3>Daftar toko &amp; langsung pakai</h3>
-   <p>Buat akun toko (butuh koneksi internet sekali di awal), cek dan sesuaikan tarif layanan, lalu kendaraan pertama bisa langsung masuk antrian secara offline.</p>
+   <p>Buat akun toko untuk langsung mengaktifkan masa coba gratis 30 hari (butuh koneksi internet sekali di awal), atur tarif layanan, lalu terima transaksi secara offline.</p>
   </article>
  </div>
 </div></section>
@@ -546,16 +546,16 @@ Belum Dibayar: 3 transaksi (Rp160.000)</pre><small>21.04</small></div>
 <section class="band alt" id="faq"><div class="wrap faq-wrap">
  <div>
   <h2>Pertanyaan yang sering ditanyakan.</h2>
-  <p class="lead">Jawaban singkat seputar program Beta, keamanan APK, perangkat, dan dukungan tim KilaPos.</p>
+  <p class="lead">Jawaban singkat seputar masa coba gratis 30 hari, keamanan APK, perangkat, dan dukungan tim KilaPos.</p>
  </div>
  <div class="faq-list">
   <details name="faq" open>
-   <summary>Apakah KilaPos benar-benar gratis selama masa Beta? Bagaimana nanti saat rilis publik?</summary>
-   <p>Ya, gratis penuh selama masa Beta. Sebelum rilis publik dan penerapan paket berbayar, semua pengguna Beta akan diberi tahu jauh-jauh hari dan tidak ada tagihan otomatis.</p>
+   <summary>Apakah KilaPos gratis dicoba? Bagaimana setelah 30 hari?</summary>
+   <p>Ya, setiap pendaftar baru langsung mendapatkan masa coba gratis penuh selama 30 hari tanpa kartu kredit dan tanpa tagihan otomatis. Jika ingin lanjut setelah 30 hari atau ingin menanyakan detail paket, Anda bisa langsung menghubungi tim kami lewat WhatsApp.</p>
   </details>
   <details name="faq">
    <summary>Kenapa unduhnya lewat file APK, bukan Google Play Store? Apakah aman?</summary>
-   <p>Karena masih tahap Beta, distribusi lewat APK membuat perbaikan bug dan fitur baru bisa dirilis cepat ke peserta Beta. File resmi hanya dari situs ini, ukuran <span data-config="apkSize">~70 MB</span>, dan bebas iklan.</p>
+   <p>Distribusi APK langsung dari situs resmi KilaPos membuat pembaruan dan perbaikan bisa lebih cepat diterima pengguna. File resmi hanya dari situs ini, ukuran <span data-config="apkSize">~70 MB</span>, dan bebas iklan.</p>
   </details>
   <details name="faq">
    <summary>Kalau HP kasir rusak atau hilang, apakah data transaksi dan member ikut hilang?</summary>
@@ -571,7 +571,7 @@ Belum Dibayar: 3 transaksi (Rp160.000)</pre><small>21.04</small></div>
   </details>
   <details name="faq">
    <summary>Kalau ada kendala install, koneksi printer, atau mau usul fitur, hubungi ke mana?</summary>
-   <p>Langsung chat tim KilaPos lewat WhatsApp di <a data-wa="setup" href="https://wa.me/6289686419737?text=Halo%20tim%20KilaPos%2C%20saya%20butuh%20bantuan%20setup%20aplikasi%20%2F%20printer%20Bluetooth%20untuk%20KilaPos%20Beta." target="_blank" rel="noopener noreferrer"><span data-config="whatsappDisplay">0896-8641-9737</span></a> atau klik tombol WhatsApp di halaman ini.</p>
+   <p>Langsung chat tim KilaPos lewat WhatsApp di <a data-wa="setup" href="https://wa.me/6289686419737?text=Halo%20tim%20KilaPos%2C%20saya%20butuh%20bantuan%20setup%20aplikasi%20%2F%20printer%20Bluetooth%20untuk%20KilaPos." target="_blank" rel="noopener noreferrer"><span data-config="whatsappDisplay">0896-8641-9737</span></a> atau klik tombol WhatsApp di halaman ini.</p>
   </details>
  </div>
 </div></section>
@@ -580,7 +580,7 @@ Belum Dibayar: 3 transaksi (Rp160.000)</pre><small>21.04</small></div>
  <div>
   <h2>Di balik KilaPos.</h2>
   <p class="lead">Dibangun oleh tim kecil yang fokus pada operasional kasir cepat dan andal tanpa internet.</p>
-  <p class="team-note">Selama masa Beta, Anda bisa berkomunikasi, berkonsultasi soal setup, dan menyampaikan masukan langsung ke tim pembuat KilaPos lewat WhatsApp.</p>
+  <p class="team-note">Anda bisa berkonsultasi soal setup, printer, maupun operasional kasir langsung ke tim pembuat KilaPos lewat WhatsApp.</p>
  </div>
  <div class="team-grid">
   <div class="member">
@@ -611,10 +611,10 @@ Belum Dibayar: 3 transaksi (Rp160.000)</pre><small>21.04</small></div>
 <section class="band end" id="kebutuhan"><div class="wrap">
  <div id="unduh">
   <h2>Pasang hari ini, pakai di shift berikutnya.</h2>
-  <p class="lead">Unduh APK Beta, daftarkan akun toko, buat profil kasir, cek daftar tarif, lalu kendaraan pertama bisa langsung masuk antrian.</p>
+  <p class="lead">Unduh APK, daftarkan akun toko untuk mengaktifkan masa coba gratis 30 hari, buat profil kasir, cek daftar tarif, lalu kendaraan pertama bisa langsung masuk antrian.</p>
   <div class="cta">
-   <a class="btn yel" data-apk-link href="https://github.com/destimroom/lp_pos_carwash/releases/download/apk-terbaru/kilapos-release.apk" rel="noopener noreferrer" download="kilapos-release.apk">Unduh APK Beta <i aria-hidden="true">&rarr;</i></a>
-   <a class="btn wa-btn" data-wa="setup" href="https://wa.me/6289686419737?text=Halo%20tim%20KilaPos%2C%20saya%20butuh%20bantuan%20setup%20aplikasi%20%2F%20printer%20Bluetooth%20untuk%20KilaPos%20Beta." target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#wa-icon"/></svg>Butuh Bantuan? Chat WhatsApp</a>
+   <a class="btn yel" data-apk-link href="https://github.com/destimroom/lp_pos_carwash/releases/download/apk-terbaru/kilapos-release.apk" rel="noopener noreferrer" download="kilapos-release.apk">Unduh APK <i aria-hidden="true">&rarr;</i></a>
+   <a class="btn wa-btn" data-wa="setup" href="https://wa.me/6289686419737?text=Halo%20tim%20KilaPos%2C%20saya%20butuh%20bantuan%20setup%20aplikasi%20%2F%20printer%20Bluetooth%20untuk%20KilaPos." target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#wa-icon"/></svg>Butuh Bantuan? Chat WhatsApp</a>
   </div>
  </div>
  <ul class="need" aria-label="Kebutuhan">
@@ -633,7 +633,6 @@ Belum Dibayar: 3 transaksi (Rp160.000)</pre><small>21.04</small></div>
    <div class="foot-brand">
     <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="18" fill="#FFC21A"/><g fill="#141414" stroke="#141414"><circle cx="30" cy="35" r="17" fill="none" stroke-width="6"/><circle cx="30" cy="35" r="5" stroke="none"/><path d="M30 30V21M34.8 33.5l8.5-2.8M33 39l5.2 7.3M27 39l-5.2 7.3M25.2 33.5l-8.5-2.8" fill="none" stroke-width="2.6" stroke-linecap="round"/><path d="M51 6C51.8 11.5 52.5 12.2 58 13C52.5 13.8 51.8 14.5 51 20C50.2 14.5 49.5 13.8 44 13C49.5 12.2 50.2 11.5 51 6Z" stroke="none"/></g></svg>
     <span>KilaPos</span>
-    <small>Beta</small>
    </div>
    <p>Aplikasi kasir cuci mobil dan motor untuk Android yang dirancang cepat, rapi, dan tetap berjalan tanpa internet untuk operasional harian outlet Anda.</p>
   </div>
@@ -642,7 +641,7 @@ Belum Dibayar: 3 transaksi (Rp160.000)</pre><small>21.04</small></div>
    <ul class="foot-links">
     <li><a href="#alur">Alur kerja</a></li>
     <li><a href="#harga">Tarif Layanan</a></li>
-    <li><a href="#beta">Program Beta</a></li>
+    <li><a href="#mulai">Coba Gratis</a></li>
     <li><a href="#cara-pasang">Cara Pasang APK</a></li>
     <li><a href="#faq">FAQ</a></li>
    </ul>
@@ -650,7 +649,7 @@ Belum Dibayar: 3 transaksi (Rp160.000)</pre><small>21.04</small></div>
   <div>
    <h4>Dukungan Langsung</h4>
    <ul class="foot-links">
-    <li><a data-wa="default" href="https://wa.me/6289686419737?text=Halo%20tim%20KilaPos%2C%20saya%20pemilik%20usaha%20cuci%20kendaraan%20dan%20tertarik%20mencoba%20versi%20Beta." target="_blank" rel="noopener noreferrer">WhatsApp: <span data-config="whatsappDisplay">0896-8641-9737</span></a></li>
+    <li><a data-wa="default" href="https://wa.me/6289686419737?text=Halo%20tim%20KilaPos%2C%20saya%20pemilik%20usaha%20cuci%20kendaraan%20dan%20tertarik%20mencoba%20gratis%2030%20hari%20aplikasi%20KilaPos." target="_blank" rel="noopener noreferrer">WhatsApp: <span data-config="whatsappDisplay">0896-8641-9737</span></a></li>
     <li>Jam layanan: <span data-config="supportHours">Senin&ndash;Minggu, 09.00&ndash;21.00 WIB</span></li>
    </ul>
   </div>
@@ -664,9 +663,8 @@ Belum Dibayar: 3 transaksi (Rp160.000)</pre><small>21.04</small></div>
  </div>
 </div></footer>
 
-<a class="wa-float" data-wa="default" href="https://wa.me/6289686419737?text=Halo%20tim%20KilaPos%2C%20saya%20pemilik%20usaha%20cuci%20kendaraan%20dan%20tertarik%20mencoba%20versi%20Beta." target="_blank" rel="noopener noreferrer" aria-label="Tanya KilaPos Beta via WhatsApp">
+<a class="wa-float" data-wa="default" href="https://wa.me/6289686419737?text=Halo%20tim%20KilaPos%2C%20saya%20pemilik%20usaha%20cuci%20kendaraan%20dan%20tertarik%20mencoba%20gratis%2030%20hari%20aplikasi%20KilaPos." target="_blank" rel="noopener noreferrer" aria-label="Chat WhatsApp KilaPos" title="Chat via WhatsApp">
  <svg aria-hidden="true"><use href="#wa-icon"/></svg>
- <span>Tanya Beta</span>
 </a>
 
 <dialog class="legal-modal" id="modal-privasi" aria-labelledby="modal-privasi-title">
@@ -678,7 +676,7 @@ Belum Dibayar: 3 transaksi (Rp160.000)</pre><small>21.04</small></div>
   <p><strong>Data operasional toko Anda tetap milik Anda.</strong> Data pelanggan (seperti nama, plat kendaraan, nomor WhatsApp, dan riwayat transaksi) disimpan untuk keperluan operasional toko pengguna di aplikasi KilaPos.</p>
   <p><strong>Tidak ada iklan atau penjualan data.</strong> KilaPos tidak menjual, menyewakan, atau membagikan data pelanggan maupun kontak WhatsApp Anda kepada pihak ketiga untuk keperluan iklan.</p>
   <p><strong>Pencadangan &amp; pemulihan.</strong> Pengguna dapat mengekspor dan menyimpan cadangan database secara mandiri ke perangkat sendiri.</p>
-  <p>Jika Anda memiliki pertanyaan terkait privasi selama masa Open Beta, silakan hubungi tim kami melalui WhatsApp di <strong data-config="whatsappDisplay">0896-8641-9737</strong>.</p>
+  <p>Jika Anda memiliki pertanyaan terkait privasi atau masa coba gratis 30 hari, silakan hubungi tim kami melalui WhatsApp di <strong data-config="whatsappDisplay">0896-8641-9737</strong>.</p>
  </div>
 </dialog>
 
@@ -688,8 +686,8 @@ Belum Dibayar: 3 transaksi (Rp160.000)</pre><small>21.04</small></div>
   <button type="button" class="modal-close" data-modal-close aria-label="Tutup">&times;</button>
  </div>
  <div class="modal-body">
-  <p><strong>Status Open Beta.</strong> KilaPos versi Beta disediakan secara gratis untuk diuji coba oleh pemilik usaha cuci kendaraan. Selama masa Beta, tidak ada biaya langganan maupun tagihan otomatis.</p>
-  <p><strong>Pemberitahuan sebelum rilis publik.</strong> Apabila nanti diberlakukan skema berbayar pada versi publik, seluruh peserta Beta akan menerima pemberitahuan terlebih dahulu sebelum ada perubahan ketentuan.</p>
+  <p><strong>Masa coba gratis 30 hari.</strong> Setiap pendaftar baru mendapatkan akses penuh gratis selama 30 hari pertama tanpa kartu kredit dan tanpa tagihan otomatis.</p>
+  <p><strong>Kelanjutan setelah masa coba.</strong> Setelah 30 hari, pengguna bebas memilih untuk melanjutkan penggunaan dengan menghubungi tim KilaPos melalui WhatsApp atau berhenti tanpa biaya.</p>
   <p><strong>Distribusi resmi.</strong> Unduh file APK KilaPos hanya melalui tautan resmi di halaman ini agar keamanan dan keaslian aplikasi tetap terjaga.</p>
   <p><strong>Tanggung jawab cadangan data.</strong> Pengguna disarankan rutin memanfaatkan fitur ekspor/backup database di aplikasi untuk menghindari kehilangan data akibat perangkat rusak atau hilang.</p>
  </div>
