@@ -40,7 +40,11 @@ const buildWaUrl = (message) =>
   // 2. Terapkan URL download APK ke seluruh tombol unduh
   document.querySelectorAll('[data-apk-link]').forEach((link) => {
     link.setAttribute('href', SITE_CONFIG.apkUrl);
-    link.setAttribute('download', SITE_CONFIG.apkFilename);
+    if (SITE_CONFIG.apkFilename) {
+      link.setAttribute('download', SITE_CONFIG.apkFilename);
+    } else {
+      link.removeAttribute('download');
+    }
     link.setAttribute('rel', 'noopener noreferrer');
   });
 
