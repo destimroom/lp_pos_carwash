@@ -6,8 +6,16 @@
  */
 const SITE_CONFIG = {
   brandName: 'KilaPos',
+  domain: 'https://www.kilapos.my.id/',
   whatsappNumber: '6289686419737',
   whatsappDisplay: '0896-8641-9737',
+  phonePlain: '089686419737',
+  emailSupport: 'kilapos2026@gmail.com',
+  businessAddress:
+    'Jl. Krisna, Cebongan Kidul, Tlogoadi, Kec. Mlati, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55286',
+  subscriptionPrice: 'Rp35.000/bulan',
+  trialDays: '30 hari',
+  gracePeriodDays: '7 hari',
   whatsappDefaultMessage:
     'Halo tim KilaPos, saya pemilik usaha cuci kendaraan dan tertarik mencoba gratis 30 hari aplikasi KilaPos.',
   whatsappSetupMessage:
