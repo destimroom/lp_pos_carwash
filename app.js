@@ -22,6 +22,8 @@ const SITE_CONFIG = {
     'Halo tim KilaPos, saya butuh bantuan setup aplikasi / printer Bluetooth untuk KilaPos.',
   apkUrl:
     'https://github.com/destimroom/lp_pos_carwash/releases/download/apk-terbaru/kilapos-release.apk',
+  latestReleaseApiUrl:
+    'https://kilapos-admin-dashboard.designteamroom.workers.dev/api/public/latest-release',
   apkFilename: 'kilapos-release.apk',
   apkVersion: '', // Opsional: isi mis. "v1.0.0" jika nomor versi rilis ingin ditampilkan
   apkSize: '~70 MB',
@@ -168,4 +170,98 @@ const buildWaUrl = (message) =>
       }
     });
   });
+
+  // 7. Sinkronisasi otomatis versi, ukuran, dan tautan unduh dari dashboard
+  const formatVersionLabel = (raw) => {
+    if (!raw) return '';
+    const cleaned = String(raw).trim().replace(/^versi\s+/i, '').replace(/^v/i, '');
+    return cleaned ? 'Versi ' + cleaned : '';
+  };
+
+  const formatSizeLabel = (release) => {
+    if (release.size_label) return String(release.size_label).trim();
+    if (typeof release.file_size === 'string' && release.file_size.trim()) {
+      return release.file_size.trim();
+    }
+    if (typeof release.file_size_mb === 'number' && Number.isFinite(release.file_size_mb)) {
+      return release.file_size_mb.toFixed(1).replace(/\.0$/, '') + ' MB';
+    }
+    if (typeof release.file_size_bytes === 'number' && Number.isFinite(release.file_size_bytes) && release.file_size_bytes > 0) {
+      return (release.file_size_bytes / (1024 * 1024)).toFixed(1).replace(/\.0$/, '') + ' MB';
+    }
+    return '';
+  };
+
+  async function syncLatestRelease() {
+    const apiUrl = SITE_CONFIG.latestReleaseApiUrl;
+    if (!apiUrl || apiUrl.includes('[ISI_URL_DASHBOARD]')) {
+      return;
+    }
+
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), 4000);
+
+    try {
+      const res = await fetch(apiUrl, {
+        signal: controller.signal,
+        headers: { Accept: 'application/json' },
+      });
+      if (!res.ok) return;
+
+      const payload = await res.json();
+      const release =
+        payload && typeof payload === 'object' && payload.data && typeof payload.data === 'object'
+          ? payload.data
+          : payload;
+      if (!release || typeof release !== 'object') return;
+
+      const storeUrl = typeof release.store_url === 'string' ? release.store_url.trim() : '';
+      const apkUrl = typeof release.apk_url === 'string' ? release.apk_url.trim() : '';
+      const targetUrl = storeUrl || apkUrl;
+
+      if (targetUrl && /^https?:\/\//i.test(targetUrl)) {
+        const isStoreLink = Boolean(storeUrl);
+        document.querySelectorAll('[data-apk-link]').forEach((link) => {
+          link.setAttribute('href', targetUrl);
+          link.setAttribute('rel', 'noopener noreferrer');
+          if (isStoreLink) {
+            link.removeAttribute('download');
+            link.setAttribute('target', '_blank');
+          } else if (SITE_CONFIG.apkFilename) {
+            link.setAttribute('download', SITE_CONFIG.apkFilename);
+          } else {
+            link.removeAttribute('download');
+          }
+        });
+      }
+
+      const versionLabel = formatVersionLabel(release.version || release.version_name);
+      if (versionLabel) {
+        document.querySelectorAll('[data-apk-version]').forEach((el) => {
+          el.textContent = versionLabel;
+          el.hidden = false;
+        });
+        document.querySelectorAll('[data-apk-version-sep]').forEach((el) => {
+          el.hidden = false;
+        });
+      }
+
+      const sizeLabel = formatSizeLabel(release);
+      if (sizeLabel) {
+        document.querySelectorAll('[data-apk-size]').forEach((el) => {
+          el.textContent = sizeLabel;
+        });
+      }
+    } catch {
+      // Diam-diam gunakan fallback dari SITE_CONFIG saat fetch gagal / timeout / CORS
+    } finally {
+      clearTimeout(timeoutId);
+    }
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', syncLatestRelease, { once: true });
+  } else {
+    syncLatestRelease();
+  }
 })();
