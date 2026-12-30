@@ -172,10 +172,24 @@ const buildWaUrl = (message) =>
   });
 
   // 7. Sinkronisasi otomatis versi, ukuran, dan tautan unduh dari dashboard
-  const formatVersionLabel = (raw) => {
-    if (!raw) return '';
-    const cleaned = String(raw).trim().replace(/^versi\s+/i, '').replace(/^v/i, '');
-    return cleaned ? 'Versi ' + cleaned : '';
+  const cleanVersionPart = (raw) => {
+    if (raw == null) return '';
+    return String(raw).trim().replace(/^versi\s+/i, '').replace(/^v/i, '');
+  };
+
+  const formatVersionLabel = (versionName, versionCode) => {
+    const ver = cleanVersionPart(versionName);
+    if (!ver) return '';
+    const build = versionCode != null ? String(versionCode).trim() : '';
+    return build ? `Versi ${ver} (build ${build})` : `Versi ${ver}`;
+  };
+
+  const buildApkFilename = (versionName, versionCode) => {
+    const ver = cleanVersionPart(versionName).replace(/[^A-Za-z0-9._-]/g, '');
+    const build = versionCode != null ? String(versionCode).trim().replace(/[^A-Za-z0-9._-]/g, '') : '';
+    if (ver && build) return `kilapos-v${ver}-b${build}.apk`;
+    if (ver) return `kilapos-v${ver}.apk`;
+    return SITE_CONFIG.apkFilename;
   };
 
   const formatSizeLabel = (release) => {
@@ -215,27 +229,30 @@ const buildWaUrl = (message) =>
           : payload;
       if (!release || typeof release !== 'object') return;
 
+      const versionName = release.version_name || release.version || '';
+      const versionCode = release.version_code ?? release.build_number ?? '';
       const storeUrl = typeof release.store_url === 'string' ? release.store_url.trim() : '';
       const apkUrl = typeof release.apk_url === 'string' ? release.apk_url.trim() : '';
       const targetUrl = storeUrl || apkUrl;
 
       if (targetUrl && /^https?:\/\//i.test(targetUrl)) {
         const isStoreLink = Boolean(storeUrl);
+        const downloadName = buildApkFilename(versionName, versionCode);
         document.querySelectorAll('[data-apk-link]').forEach((link) => {
           link.setAttribute('href', targetUrl);
           link.setAttribute('rel', 'noopener noreferrer');
           if (isStoreLink) {
             link.removeAttribute('download');
             link.setAttribute('target', '_blank');
-          } else if (SITE_CONFIG.apkFilename) {
-            link.setAttribute('download', SITE_CONFIG.apkFilename);
+          } else if (downloadName) {
+            link.setAttribute('download', downloadName);
           } else {
             link.removeAttribute('download');
           }
         });
       }
 
-      const versionLabel = formatVersionLabel(release.version || release.version_name);
+      const versionLabel = formatVersionLabel(versionName, versionCode);
       if (versionLabel) {
         document.querySelectorAll('[data-apk-version]').forEach((el) => {
           el.textContent = versionLabel;
