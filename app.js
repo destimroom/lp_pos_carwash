@@ -21,10 +21,10 @@ const SITE_CONFIG = {
   whatsappSetupMessage:
     'Halo tim KilaPos, saya butuh bantuan setup aplikasi / printer Bluetooth untuk KilaPos.',
   apkUrl:
-    'https://github.com/destimroom/lp_pos_carwash/releases/download/apk-terbaru/kilapos-release.apk',
+    'https://github.com/destimroom/kilapos-releases/releases/download/v1.0.0/kilapos-v1.0.0-b1.apk',
   latestReleaseApiUrl:
     'https://kilapos-admin-dashboard.designteamroom.workers.dev/api/public/latest-release',
-  apkFilename: 'kilapos-release.apk',
+  apkFilename: 'kilapos-v1.0.0-b1.apk',
   apkVersion: '', // Opsional: isi mis. "v1.0.0" jika nomor versi rilis ingin ditampilkan
   apkSize: '~70 MB',
   minAndroid: 'Android 8.0+',

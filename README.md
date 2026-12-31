@@ -22,7 +22,7 @@ Sajikan folder ini dengan hosting statis lokal (mis. Live Server / `npx serve .`
 
 Seluruh tombol **Unduh APK** (`data-apk-link`) saat ini mengarah ke **GitHub Releases**:
 
-`https://github.com/destimroom/lp_pos_carwash/releases/download/apk-terbaru/kilapos-release.apk`
+`https://github.com/destimroom/kilapos-releases/releases/download/v1.0.0/kilapos-v1.0.0-b1.apk`
 
 ## Konfigurasi penting di `app.js`
 
@@ -42,8 +42,8 @@ Seluruh nilai yang sering berubah terpusat di objek `SITE_CONFIG` di bagian pali
 | `gracePeriodDays` | Masa tenggang setelah trial/langganan | `'7 hari'` |
 | `whatsappDefaultMessage` | Pesan WA default (`data-wa="default"`) | Pesan minat coba gratis 30 hari |
 | `whatsappSetupMessage` | Pesan WA bantuan setup (`data-wa="setup"`) | Pesan bantuan setup / printer Bluetooth |
-| `apkUrl` | URL unduh APK / tujuan tombol `data-apk-link` | Link GitHub Releases (`apk-terbaru`) |
-| `apkFilename` | Nilai atribut `download` (kosongkan jika bukan file APK langsung, mis. Play Store) | `'kilapos-release.apk'` |
+| `apkUrl` | URL unduh APK / tujuan tombol `data-apk-link` | Link GitHub Releases (`kilapos-releases`, tag `v1.0.0`) |
+| `apkFilename` | Nilai atribut `download` (kosongkan jika bukan file APK langsung, mis. Play Store) | `'kilapos-v1.0.0-b1.apk'` |
 | `apkVersion` | Opsional: versi rilis jika ingin ditampilkan | `''` |
 | `apkSize` | Label ukuran file APK (`data-config="apkSize"`) | `'~70 MB'` |
 | `minAndroid` | Syarat versi Android (`data-config="minAndroid"`) | `'Android 8.0+'` |
