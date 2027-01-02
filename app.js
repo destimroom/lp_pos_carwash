@@ -177,11 +177,9 @@ const buildWaUrl = (message) =>
     return String(raw).trim().replace(/^versi\s+/i, '').replace(/^v/i, '');
   };
 
-  const formatVersionLabel = (versionName, versionCode) => {
+  const formatVersionLabel = (versionName) => {
     const ver = cleanVersionPart(versionName);
-    if (!ver) return '';
-    const build = versionCode != null ? String(versionCode).trim() : '';
-    return build ? `Versi ${ver} (build ${build})` : `Versi ${ver}`;
+    return ver ? `v${ver}` : '';
   };
 
   const buildApkFilename = (versionName, versionCode) => {
@@ -252,7 +250,7 @@ const buildWaUrl = (message) =>
         });
       }
 
-      const versionLabel = formatVersionLabel(versionName, versionCode);
+      const versionLabel = formatVersionLabel(versionName);
       if (versionLabel) {
         document.querySelectorAll('[data-apk-version]').forEach((el) => {
           el.textContent = versionLabel;
